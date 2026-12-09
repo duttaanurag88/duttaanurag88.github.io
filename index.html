@@ -1,112 +1,33 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Anurag Dutta — developer portfolio, projects, skills and contact information.">
-  <meta name="theme-color" content="#0b1020">
-  <title>Anurag Dutta | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Anurag Dutta — aspiring software developer.">
+<meta name="theme-color" content="#0b1020">
+<title>Anurag Dutta | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Anurag Dutta home"><span class="brand-mark">A</span><span>Anurag<span class="brand-dot">.</span></span></a>
-    <nav id="nav" class="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☼</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & OPPORTUNITIES</div>
-        <p class="intro">Hello, I'm</p>
-        <h1>Anurag <span>Dutta.</span></h1>
-        <h2>Developer in progress. <span class="gradient-text">Problem solver by mindset.</span></h2>
-        <p class="hero-text">I enjoy building useful digital experiences, exploring software development and turning ideas into working projects.</p>
-        <div class="hero-buttons">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="#contact">Get in touch</a>
-        </div>
-        <div class="social-links">
-          <a data-link="github" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a data-link="linkedin" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="Decorative developer code illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="code-card">
-          <div class="code-top"><span></span><span></span><span></span><small>anurag.py</small></div>
-          <div class="code-content">
-            <p><i>01</i> <b>class</b> Developer:</p>
-            <p><i>02</i> &nbsp; name = <em>"Anurag"</em></p>
-            <p><i>03</i> &nbsp; skills = [</p>
-            <p><i>04</i> &nbsp;&nbsp; <em>"Python"</em>, <em>"JavaScript"</em>,</p>
-            <p><i>05</i> &nbsp;&nbsp; <em>"HTML"</em>, <em>"CSS"</em>, <em>"SQL"</em></p>
-            <p><i>06</i> &nbsp; ]</p>
-            <p><i>07</i> &nbsp; <b>def</b> build(self):</p>
-            <p><i>08</i> &nbsp;&nbsp; <b>return</b> <em>"Keep learning."</em><span class="cursor"></span></p>
-          </div>
-        </div>
-        <div class="floating-chip chip-one"> &lt;/&gt; Web</div><div class="floating-chip chip-two">✦ Python</div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
-
-    <section class="section about-section" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">what I do.</span></h2></div>
-      <div class="about-grid">
-        <div class="about-main"><p class="lead">Curious mind. Practical builder. Always learning.</p><p>I'm Anurag Dutta, an aspiring developer interested in creating software that solves real problems. I work with Python, JavaScript, HTML, CSS and SQL, and I enjoy learning by building projects and improving them over time.</p><p>My current project interests include fitness technology and AI-powered career support. I'm focused on strengthening my fundamentals, writing better code and growing as a developer.</p></div>
-        <div class="about-note"><span class="note-icon">✳</span><h3>My approach</h3><p>Learn the fundamentals, build something real, test it, and keep making it better.</p><div class="note-line"></div><span class="note-caption">CURIOSITY → CODE → IMPROVEMENT</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Technologies I <span class="gradient-text">work with.</span></h2><p class="section-subtitle">The tools I'm learning and using as I build my development skills.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programming & problem solving</p></article>
-        <article class="skill-card"><span class="skill-icon yellow">JS</span><h3>JavaScript</h3><p>Interactive web experiences</p></article>
-        <article class="skill-card"><span class="skill-icon orange">5</span><h3>HTML</h3><p>Web structure & semantics</p></article>
-        <article class="skill-card"><span class="skill-icon blue">3</span><h3>CSS</h3><p>Responsive layouts & styling</p></article>
-        <article class="skill-card"><span class="skill-icon purple">DB</span><h3>SQL</h3><p>Relational data & queries</p></article>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects I'm <span class="gradient-text">building.</span></h2><p class="section-subtitle">A selection of projects that reflect what I'm learning and creating.</p></div>
-      <div class="projects-grid">
-        <article class="project-card featured">
-          <div class="project-art fit-art"><div class="art-label">01 / FITNESS TECHNOLOGY</div><div class="dashboard-mock"><div class="mock-sidebar"></div><div class="mock-content"><div class="mock-line wide"></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-chart"></div></div></div><span class="art-symbol">✳</span></div>
-          <div class="project-info"><div class="project-meta"><span>WEB APPLICATION</span><span>IN DEVELOPMENT</span></div><h3>Fit Track</h3><p>A fitness tracking platform designed around dedicated student, coach and admin experiences. The project includes dashboard interfaces and features for managing fitness-related workflows.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Backend</span></div><div class="project-links"><a data-project="fittrack" href="https://github.com/" target="_blank" rel="noreferrer">View repository ↗</a><span class="project-status">Project details to be added</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art career-art"><div class="art-label">02 / CAREER TECHNOLOGY</div><div class="career-orbit"><span>AI</span><i></i><i></i><i></i></div><div class="career-caption">FIND YOUR<br> NEXT DIRECTION.</div></div>
-          <div class="project-info"><div class="project-meta"><span>AI-POWERED PLATFORM</span><span>PLANNING / DEVELOPMENT</span></div><h3>CareerConnect AI</h3><p>An AI-focused career platform concept intended to help users explore career paths and connect their skills with relevant opportunities.</p><div class="tags"><span>Python</span><span>AI</span><span>SQL</span><span>Web Development</span></div><div class="project-links"><a data-project="careerconnect" href="https://github.com/" target="_blank" rel="noreferrer">View repository ↗</a><span class="project-status">Project details to be added</span></div></div>
-        </article>
-      </div>
-      <p class="project-footnote">Repository links and project descriptions are placeholders until you add your actual GitHub repository URLs and confirmed technical details.</p>
-    </section>
-
-    <section class="section journey-section" id="journey">
-      <div class="section-heading"><p class="eyebrow">04 / THE JOURNEY</p><h2>Growing one project <span class="gradient-text">at a time.</span></h2></div>
-      <div class="journey-card"><div class="journey-mark">↗</div><div><h3>Continuous learning</h3><p>Building a strong foundation in programming, web development and databases through hands-on practice.</p></div><span class="journey-date">ONGOING</span></div>
-      <div class="journey-card"><div class="journey-mark">⌘</div><div><h3>Project-based development</h3><p>Applying concepts through Fit Track and the CareerConnect AI project.</p></div><span class="journey-date">ONGOING</span></div>
-      <div class="journey-card"><div class="journey-mark">✦</div><div><h3>Next milestone</h3><p>Keep improving code quality, documenting projects and collaborating through GitHub.</p></div><span class="journey-date">UP NEXT</span></div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="contact-panel"><p class="eyebrow">05 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>I'm interested in learning, collaborating and discussing opportunities to build useful things.</p><div class="contact-actions"><a class="button primary" data-link="email" href="mailto:your.email@example.com">Send me an email ↗</a><a class="button secondary" data-link="github" href="https://github.com/" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></div>
-    </section>
-  </main>
-  <footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>Anurag<span class="brand-dot">.</span></span></a><p>Designed & built by Anurag Dutta · <span id="year"></span></p><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="header"><nav class="nav wrap"><a class="logo" href="#home"><b>A</b> ANURAG<span>.</span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="github" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">GitHub ↗</a></div></nav></header>
+<main>
+<section class="hero wrap" id="home"><div class="hero-copy reveal"><div class="eyebrow"><i></i> OPEN TO LEARNING & BUILDING</div><p class="hello">Hello, I'm</p><h1>Anurag <em>Dutta</em><span>.</span></h1><h2>Aspiring Software Developer</h2><p class="intro">I enjoy turning ideas into useful digital experiences. I’m learning, experimenting, and building projects with Python, JavaScript, and web technologies.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div><div class="meta">BASED IN INDIA <i></i> ALWAYS LEARNING</div></div>
+<div class="art reveal"><div class="orbit"></div><div class="code"><div class="code-head"><span></span><span></span><span></span><small>developer.py</small></div><pre><b>01</b> <i>class</i> <strong>Developer</strong>:
+<b>02</b>   name = <mark>"Anurag"</mark>
+<b>03</b>   skills = [
+<b>04</b>     <mark>"Python"</mark>,
+<b>05</b>     <mark>"JavaScript"</mark>
+<b>06</b>   ]
+<b>07</b>   <i>def</i> <strong>build</strong>(self):
+<b>08</b>     <i>return</i> <mark>"Keep creating."</mark></pre><div class="code-foot">▍ learning_mode = True</div></div><div class="float f1">Py &nbsp; Python</div><div class="float f2">JS &nbsp; JavaScript</div></div><a class="scroll" href="#about">↓ &nbsp; SCROLL TO EXPLORE</a></section>
+<section class="section wrap" id="about"><p class="label">01 / ABOUT</p><div class="heading"><h2>Curious mind.<br><em>Builder's mindset.</em></h2></div><div class="about"><div><h3>I’m an aspiring developer focused on learning by building.</h3><p>I like exploring how software works, improving my problem-solving skills, and creating practical applications. My current work includes a fitness tracking platform and an AI-focused career platform.</p><p>This portfolio is where I share what I’m learning and the projects I’m working on. It will grow as I do.</p></div><blockquote>✳<br>“Progress comes from staying curious, writing code, and improving one step at a time.”<small>MY DEVELOPMENT PHILOSOPHY</small></blockquote></div></section>
+<section class="section skills" id="skills"><div class="wrap"><p class="label">02 / TOOLKIT</p><h2>Technologies I <em>work with.</em></h2><p class="sub">The tools I’m learning and using to bring ideas to life.</p><div class="skill-grid"><article><b class="py">Py</b><h3>Python</h3><p>Programming & problem solving</p></article><article><b class="js">JS</b><h3>JavaScript</h3><p>Interactive web experiences</p></article><article><b class="html">5</b><h3>HTML</h3><p>Semantic web structure</p></article><article><b class="css">#</b><h3>CSS</h3><p>Responsive visual design</p></article><article><b class="sql">DB</b><h3>SQL</h3><p>Structured data</p></article></div></div></section>
+<section class="section wrap" id="projects"><p class="label">03 / SELECTED WORK</p><h2>Projects that turn ideas <em>into reality.</em></h2><p class="sub">A look at what I’m building. Details will grow as each project develops.</p><div class="projects">
+<article class="project"><div class="visual fitness"><div class="mock"><aside></aside><div><i></i><div class="stats"><b></b><b></b><b></b></div><div class="chart"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><small>01 / FITNESS</small></div><div class="project-body"><small>WEB APPLICATION</small><h3>Fit Track</h3><p>A fitness tracking platform with dedicated experiences for students, coaches, and administrators.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/duttaanurag88?tab=repositories" target="_blank" rel="noreferrer">Find project repository ↗</a><small class="note">Replace with the exact Fit Track repository URL when confirmed.</small></div></article>
+<article class="project"><div class="visual career"><div class="window"><div class="bar">● ● ●</div><div class="window-content"><aside></aside><div><i></i><b></b><b></b><b></b></div></div></div><small>02 / CAREER</small></div><div class="project-body"><small>AI-POWERED PLATFORM</small><h3>CareerConnect AI</h3><p>An AI-powered job and internship platform focused on resume analysis, skill matching, and application tracking.</p><div class="tags"><span>HTML</span><span>AI</span><span>Career Tech</span></div><a href="https://github.com/duttaanurag88/CareerConnect-AI" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
+</div><p class="footnote">Add verified screenshots, demo links, technology details, and repository links as they become available.</p></section>
+<section class="journey"><div class="wrap journey-inner"><div><p class="label">04 / WHAT'S NEXT</p><h2>Always building.<br><em>Always becoming.</em></h2></div><p>I’m strengthening my fundamentals, exploring new tools, and improving my projects through hands-on practice. This portfolio will evolve alongside that journey.</p><a href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">Follow my work on GitHub ↗</a></div></section>
+<section class="section wrap" id="contact"><div class="contact"><div><p class="label">05 / CONTACT</p><h2>Have an idea?<br><em>Let's connect.</em></h2><p class="sub">Find my work and follow my development journey on GitHub.</p><a class="btn primary" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">Visit my GitHub ↗</a></div><div class="signature">A<span>.</span><small>ANURAG DUTTA<br>github.com/duttaanurag88 ↗</small></div></div></section>
+</main><footer class="footer wrap"><a class="logo" href="#home"><b>A</b> ANURAG<span>.</span></a><p>Designed & built with curiosity. © <span id="year"></span> Anurag Dutta.</p><a href="#home">BACK TO TOP ↑</a></footer>
+</body></html>
