@@ -1,22 +1,17 @@
 # Anurag Dutta — Developer Portfolio
 
-Responsive personal portfolio made with HTML, CSS and vanilla JavaScript.
+A responsive, animated personal portfolio built with HTML, CSS, and JavaScript.
 
-## Included
-- Professional hero section and navigation
-- About, skills, projects, learning journey and contact sections
-- Responsive mobile layout
-- Animated section reveals and mobile navigation
-- Accessibility support for reduced-motion preferences
+## Features
+- Tech-inspired dark interface with neon accents and subtle grid background
+- Profile photo hero section
+- Animated developer-role typing effect
+- Scroll reveal, floating tags, and hover interactions
+- Responsive mobile navigation
+- Skills, projects, journey, and contact sections
 
-## Preview
-Open `index.html` in a browser.
+## Run locally
+Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-## Publish
-Upload the contents of this folder directly into the root of `duttaanurag88.github.io`, commit to `main`, and keep GitHub Pages configured for `main` / `/(root)`.
-
-## Personalize before publishing
-- The Fit Track card links to your GitHub repositories page because its exact repository URL has not been confirmed. Replace it with the correct Fit Track repository URL when known.
-- The CareerConnect AI link uses the repository URL visible in your GitHub profile.
-- Add verified screenshots, demo links, and exact technology details when available.
-- No email address or unverified contact details have been invented.
+## Publish with GitHub Pages
+Keep `index.html`, `style.css`, `script.js`, and `profile-photo.webp` together in the repository root. Commit changes to the configured Pages branch.
