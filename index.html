@@ -1,54 +1,722 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Anurag Dutta — aspiring software developer.">
-<meta name="theme-color" content="#0b1020">
-<title>Anurag Dutta | Developer Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="profile-photo.webp" type="image/webp"><script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Anurag Dutta — aspiring software developer building with Python, JavaScript, and web technologies.">
+  <meta name="theme-color" content="#070b16">
+  <title>Anurag Dutta | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="profile-photo.webp" type="image/webp">
+  <script src="script.js" defer></script>
 </head>
-<body>
-<header class="header"><nav class="nav wrap"><a class="logo" href="#home"><b>A</b> ANURAG<span>.</span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><a class="github" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">GitHub ↗</a></div></nav></header>
-<main>
-<section class="hero wrap" id="home"><div class="hero-copy reveal"><div class="eyebrow"><i></i> OPEN TO LEARNING & BUILDING</div><p class="hello">Hello, I'm</p><h1>Anurag <em>Dutta</em><span>.</span></h1><h2 class="role-line">Aspiring <span id="typed-role">Software Developer</span><span class="type-caret">▍</span></h2><p class="intro">I enjoy turning ideas into useful digital experiences. I’m learning, experimenting, and building projects with Python, JavaScript, and web technologies.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div><div class="meta">BASED IN INDIA <i></i> ALWAYS LEARNING</div>
-<div class="terminal-chip"><span>❯</span> <code>const goal = "build something meaningful";</code></div></div>
-<div class="art reveal">
-  <div class="photo-orbit orbit-one"></div>
-  <div class="photo-orbit orbit-two"></div>
-  <div class="profile-frame">
-    <div class="profile-glow"></div>
-    <img class="profile-photo" src="profile-photo.webp" alt="Portrait of Anurag Dutta">
-    <span class="photo-badge"><i></i> BUILDING & LEARNING</span>
+<body data-fx="on">
+  <!-- Interactive Ambient Layers -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-mesh" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
   </div>
-  <div class="float f1"><span class="float-icon">Py</span> Python</div>
-  <div class="float f2"><span class="float-icon">JS</span> JavaScript</div>
-  <div class="float f3">&lt;/&gt; Web Developer</div>
-</div><a class="scroll" href="#about">↓ &nbsp; SCROLL TO EXPLORE</a></section>
-<section class="section wrap" id="about"><p class="label">01 / ABOUT</p><div class="heading"><h2>Curious mind.<br><em>Builder's mindset.</em></h2></div><div class="about"><div><h3>I’m an aspiring developer focused on learning by building.</h3><p>I like exploring how software works, improving my problem-solving skills, and creating practical applications. My current work includes a fitness tracking platform and an AI-focused career platform.</p><p>This portfolio is where I share what I’m learning and the projects I’m working on. It will grow as I do.</p></div><blockquote>✳<br>“Progress comes from staying curious, writing code, and improving one step at a time.”<small>MY DEVELOPMENT PHILOSOPHY</small></blockquote></div></section>
-<section class="section skills" id="skills"><div class="wrap"><p class="label">02 / TOOLKIT</p><h2>Technologies I <em>work with.</em></h2><p class="sub">The tools I’m learning and using to bring ideas to life.</p><div class="skill-grid"><article><b class="py">Py</b><h3>Python</h3><p>Programming & problem solving</p></article><article><b class="js">JS</b><h3>JavaScript</h3><p>Interactive web experiences</p></article><article><b class="html">5</b><h3>HTML</h3><p>Semantic web structure</p></article><article><b class="css">#</b><h3>CSS</h3><p>Responsive visual design</p></article><article><b class="sql">DB</b><h3>SQL</h3><p>Structured data</p></article></div></div></section>
-<section class="section wrap" id="projects"><p class="label">03 / SELECTED WORK</p><h2>Projects that turn ideas <em>into reality.</em></h2><p class="sub">A look at what I’m building. Details will grow as each project develops.</p><div class="projects">
-<article class="project"><div class="visual fitness"><div class="mock"><aside></aside><div><i></i><div class="stats"><b></b><b></b><b></b></div><div class="chart"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><small>01 / FITNESS</small></div><div class="project-body"><small>WEB APPLICATION</small><h3>Fit Track</h3><p>A fitness tracking platform with dedicated experiences for students, coaches, and administrators.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/duttaanurag88?tab=repositories" target="_blank" rel="noreferrer">Find project repository ↗</a><small class="note">Replace with the exact Fit Track repository URL when confirmed.</small></div></article>
-<article class="project"><div class="visual career"><div class="window"><div class="bar">● ● ●</div><div class="window-content"><aside></aside><div><i></i><b></b><b></b><b></b></div></div></div><small>02 / CAREER</small></div><div class="project-body"><small>AI-POWERED PLATFORM</small><h3>CareerConnect AI</h3><p>An AI-powered job and internship platform focused on resume analysis, skill matching, and application tracking.</p><div class="tags"><span>HTML</span><span>AI</span><span>Career Tech</span></div><a href="https://github.com/duttaanurag88/CareerConnect-AI" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
-</div><p class="footnote">Explore the repositories for current code, updates, and project progress.</p></section>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 
-<section class="section certificates-section" id="certificates"><div class="wrap">
-<p class="label">04 / CERTIFICATIONS & ACHIEVEMENTS</p>
-<h2>Learning milestones.<br><em>Proof of progress.</em></h2>
-<p class="sub">A collection of certificates, completion badges, and learning achievements earned through structured programmes and self-paced learning.</p>
-<div class="certificate-grid">
-<article class="certificate-card"><a class="certificate-image" href="certificates/ai-for-all-ai-aware-certificate.webp" target="_blank" rel="noreferrer"><img src="certificates/ai-for-all-ai-aware-certificate.webp" alt="AI For All — AI Aware certificate"></a><div class="certificate-body"><span class="certificate-provider">INTEL · CBSE · DIGITAL INDIA</span><h3>AI For All — AI Aware</h3><p>Completed the AI Aware stage of the AI For All programme.</p><div class="certificate-meta">14 September 2025</div><div class="certificate-links"><a href="certificates/ai-for-all-ai-aware-certificate.webp" target="_blank" rel="noreferrer">View certificate ↗</a><a href="certificates/ai-for-all-ai-aware-badge.webp" target="_blank" rel="noreferrer">View badge</a></div></div></article>
-<article class="certificate-card"><a class="certificate-image" href="certificates/ai-for-all-ai-appreciate-certificate.webp" target="_blank" rel="noreferrer"><img src="certificates/ai-for-all-ai-appreciate-certificate.webp" alt="AI For All — AI Appreciate certificate"></a><div class="certificate-body"><span class="certificate-provider">INTEL · CBSE · DIGITAL INDIA</span><h3>AI For All — AI Appreciate</h3><p>Completed the AI Appreciate stage of the AI For All programme.</p><div class="certificate-meta">14 September 2025</div><div class="certificate-links"><a href="certificates/ai-for-all-ai-appreciate-certificate.webp" target="_blank" rel="noreferrer">View certificate ↗</a><a href="certificates/ai-for-all-ai-appreciate-badge.webp" target="_blank" rel="noreferrer">View badge</a></div></div></article>
-<article class="certificate-card"><a class="certificate-image badge-preview" href="certificates/google-cloud-introduction-to-generative-ai.webp" target="_blank" rel="noreferrer"><img src="certificates/google-cloud-introduction-to-generative-ai.webp" alt="Google Cloud Introduction to Generative AI completion badge"></a><div class="certificate-body"><span class="certificate-provider">GOOGLE CLOUD</span><h3>Introduction to Generative AI</h3><p>Completion badge for introductory learning in generative AI.</p><div class="certificate-meta">Completion badge</div><div class="certificate-links"><a href="certificates/google-cloud-introduction-to-generative-ai.webp" target="_blank" rel="noreferrer">View badge ↗</a></div></div></article>
-<article class="certificate-card"><a class="certificate-image" href="certificates/microsoft-github-copilot-prompt-engineering.webp" target="_blank" rel="noreferrer"><img src="certificates/microsoft-github-copilot-prompt-engineering.webp" alt="Microsoft Learn achievement for Introduction to prompt engineering with GitHub Copilot"></a><div class="certificate-body"><span class="certificate-provider">MICROSOFT LEARN</span><h3>Introduction to Prompt Engineering with GitHub Copilot</h3><p>Completed a Microsoft Learn achievement covering prompt engineering with GitHub Copilot.</p><div class="certificate-meta">4 December 2026</div><div class="certificate-links"><a href="certificates/microsoft-github-copilot-prompt-engineering.webp" target="_blank" rel="noreferrer">View achievement ↗</a><a href="https://learn.microsoft.com/en-in/users/anuragdutta-2510/achievements/print/j8lnagvt" target="_blank" rel="noreferrer">Microsoft Learn</a></div></div></article>
-<article class="certificate-card"><a class="certificate-image" href="certificates/microsoft-analytics-process-achievement.pdf" target="_blank" rel="noreferrer"><img src="certificates/microsoft-analytics-process-achievement-preview.jpg" alt="Microsoft Learn achievement for exploring the analytics process"></a><div class="certificate-body"><span class="certificate-provider">MICROSOFT LEARN</span><h3>Explore the Analytics Process That Turns Data into Insights</h3><p>Completed a learning achievement exploring how data analytics turns data into insights.</p><div class="certificate-meta">5 December 2026</div><div class="certificate-links"><a href="certificates/microsoft-analytics-process-achievement.pdf" target="_blank" rel="noreferrer">View achievement PDF ↗</a><a href="https://learn.microsoft.com/en-us/users/anuragdutta-2510/achievements/print/pcdhkd94?source=docs" target="_blank" rel="noreferrer">Microsoft Learn</a></div></div></article>
-<article class="certificate-card"><a class="certificate-image" href="certificates/foundations-of-git-certificate.pdf" target="_blank" rel="noreferrer"><img src="certificates/foundations-of-git-certificate-preview.jpg" alt="Foundations of Git certification course certificate"></a><div class="certificate-body"><span class="certificate-provider">CERTIFICATION COURSE</span><h3>Foundations of Git</h3><p>Completed the Foundations of Git certification course.</p><div class="certificate-meta">Issued 12 December 2026</div><div class="certificate-links"><a href="certificates/foundations-of-git-certificate.pdf" target="_blank" rel="noreferrer">View certificate PDF ↗</a></div></div></article>
-</div><p class="certificate-note">Certificates and badges are displayed as provided. Select any preview or link to open the original file.</p>
-</div></section>
+  <!-- Sticky Navigation HUD -->
+  <header class="header" id="header">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="logo" href="#home">
+        <b class="logo-mark">A</b>
+        <span class="logo-text" data-scramble="ANURAG">ANURAG</span><span class="logo-dot">.</span>
+      </a>
 
-<section class="journey"><div class="wrap journey-inner"><div><p class="label">05 / WHAT'S NEXT</p><h2>Always building.<br><em>Always becoming.</em></h2></div><p>I’m strengthening my fundamentals, exploring new tools, and improving my projects through hands-on practice. This portfolio will evolve alongside that journey.</p><a href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">Follow my work on GitHub ↗</a></div></section>
-<section class="section wrap" id="contact"><div class="contact"><div><p class="label">06 / CONTACT</p><h2>Have an idea?<br><em>Let's connect.</em></h2><p class="sub">Find my work and follow my development journey on GitHub.</p><a class="btn primary" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">Visit my GitHub ↗</a></div><div class="signature">A<span>.</span><small>ANURAG DUTTA<br>github.com/duttaanurag88 ↗</small></div></div></section>
-</main><footer class="footer wrap"><a class="logo" href="#home"><b>A</b> ANURAG<span>.</span></a><p>Designed & built with curiosity and code. © <span id="year"></span> Anurag Dutta.</p><a href="#home">BACK TO TOP ↑</a></footer>
-</body></html>
+      <div class="links" id="nav-links">
+        <a href="#about" data-section="about">About</a>
+        <a href="#skills" data-section="skills">Skills</a>
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#certificates" data-section="certificates">Certificates</a>
+        <a href="#contact" data-section="contact">Contact</a>
+        <button class="cmd-trigger" id="cmd-trigger" type="button" aria-label="Open command palette (Ctrl+K)">
+          <span class="cmd-icon">⌘</span>
+          <span class="cmd-label">Menu</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <a class="github" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub <span>↗</span>
+        </a>
+      </div>
+
+      <div class="nav-mobile-actions">
+        <button class="cmd-trigger-mobile" id="cmd-trigger-mobile" type="button" aria-label="Open command palette">⌘</button>
+        <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Desktop Section Rail Navigator -->
+  <aside class="section-rail" aria-label="Section indicator">
+    <a href="#home" class="rail-dot active" data-rail="home" aria-label="Hero"><span>00</span></a>
+    <a href="#about" class="rail-dot" data-rail="about" aria-label="About"><span>01</span></a>
+    <a href="#skills" class="rail-dot" data-rail="skills" aria-label="Skills"><span>02</span></a>
+    <a href="#projects" class="rail-dot" data-rail="projects" aria-label="Projects"><span>03</span></a>
+    <a href="#certificates" class="rail-dot" data-rail="certificates" aria-label="Certificates"><span>04</span></a>
+    <a href="#journey" class="rail-dot" data-rail="journey" aria-label="What's Next"><span>05</span></a>
+    <a href="#contact" class="rail-dot" data-rail="contact" aria-label="Contact"><span>06</span></a>
+    <div class="rail-percent" id="rail-percent">00%</div>
+  </aside>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero wrap" id="home" data-spy>
+      <div class="hero-copy" data-reveal="up">
+        <div class="eyebrow">
+          <i class="pulse-dot"></i>
+          <span data-scramble="OPEN TO LEARNING & BUILDING">OPEN TO LEARNING &amp; BUILDING</span>
+          <span class="eyebrow-tag">v2.0</span>
+        </div>
+
+        <p class="hello"><span class="mono-slash">//</span> Hello, I'm</p>
+        <h1 class="hero-title">
+          <span class="title-line">Anurag</span>
+          <span class="title-line"><em>Dutta</em><span class="accent-dot">.</span></span>
+        </h1>
+
+        <h2 class="role-line">
+          <span class="role-prefix">Aspiring</span>
+          <span id="typed-role">Software Developer</span><span class="type-caret">▍</span>
+        </h2>
+
+        <p class="intro">
+          I enjoy turning ideas into useful digital experiences. I’m learning, experimenting, and building projects with Python, JavaScript, and web technologies.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary magnetic" href="#projects">
+            <span>Explore my work</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+          <a class="btn secondary magnetic" href="#contact">
+            <span>Get in touch</span>
+          </a>
+          <button class="btn ghost-mono" id="fx-toggle" type="button" title="Toggle visual effects">
+            <i class="fx-dot"></i> FX: <span id="fx-state">ON</span>
+          </button>
+        </div>
+
+        <div class="meta">
+          <span>BASED IN INDIA</span>
+          <i class="meta-sep"></i>
+          <span>ALWAYS LEARNING</span>
+          <i class="meta-sep"></i>
+          <span class="mono-time" id="hero-status">SYS.READY</span>
+        </div>
+
+        <button class="terminal-chip" id="hero-terminal-chip" type="button" title="Click to cycle command or open terminal">
+          <span class="prompt-symbol">❯</span>
+          <code id="hero-cmd-text">const goal = "build something meaningful";</code>
+          <span class="chip-hint">click</span>
+        </button>
+      </div>
+
+      <div class="art" id="hero-stage" data-reveal="scale">
+        <div class="hud-corner hc-tl" aria-hidden="true"></div>
+        <div class="hud-corner hc-tr" aria-hidden="true"></div>
+        <div class="hud-corner hc-bl" aria-hidden="true"></div>
+        <div class="hud-corner hc-br" aria-hidden="true"></div>
+        <span class="hud-coord hud-top" aria-hidden="true">LAT 20.5° N · DEV.MODE</span>
+        <span class="hud-coord hud-bottom" aria-hidden="true">PROFILE // ANURAG.DUTTA</span>
+
+        <div class="photo-orbit orbit-one" aria-hidden="true"><span class="orbit-node"></span></div>
+        <div class="photo-orbit orbit-two" aria-hidden="true"><span class="orbit-node n2"></span></div>
+        <div class="photo-orbit orbit-three" aria-hidden="true"></div>
+
+        <div class="tilt-layer" id="hero-tilt">
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <div class="profile-viewport">
+              <img class="profile-photo" src="profile-photo.webp" alt="Portrait of Anurag Dutta">
+              <div class="photo-vignette" aria-hidden="true"></div>
+              <div class="photo-scanline" aria-hidden="true"></div>
+            </div>
+            <span class="photo-badge"><i class="pulse-dot"></i> BUILDING &amp; LEARNING</span>
+          </div>
+        </div>
+
+        <div class="float f1" data-depth="0.06"><span class="float-icon py-tint">Py</span> Python</div>
+        <div class="float f2" data-depth="0.08"><span class="float-icon js-tint">JS</span> JavaScript</div>
+        <div class="float f3" data-depth="0.05"><span class="float-icon web-tint">&lt;/&gt;</span> Web Developer</div>
+        <div class="float f4" data-depth="0.07"><span class="float-icon git-tint">⎇</span> Git &amp; AI</div>
+      </div>
+
+      <a class="scroll" href="#about">
+        <span class="scroll-mouse" aria-hidden="true"><i></i></span>
+        <span>SCROLL TO EXPLORE</span>
+      </a>
+    </section>
+
+    <!-- ===== TECH MARQUEE ===== -->
+    <div class="marquee-strip" aria-label="Technologies and focus areas">
+      <div class="marquee-track">
+        <span><i class="m-dot"></i> PYTHON</span>
+        <span><i class="m-dot"></i> JAVASCRIPT</span>
+        <span><i class="m-dot"></i> HTML5</span>
+        <span><i class="m-dot"></i> CSS3</span>
+        <span><i class="m-dot"></i> SQL</span>
+        <span><i class="m-dot"></i> GIT &amp; GITHUB</span>
+        <span><i class="m-dot"></i> GENERATIVE AI</span>
+        <span><i class="m-dot"></i> GITHUB COPILOT</span>
+        <span><i class="m-dot"></i> DATA ANALYTICS</span>
+        <span><i class="m-dot"></i> PROBLEM SOLVING</span>
+        <span aria-hidden="true"><i class="m-dot"></i> PYTHON</span>
+        <span aria-hidden="true"><i class="m-dot"></i> JAVASCRIPT</span>
+        <span aria-hidden="true"><i class="m-dot"></i> HTML5</span>
+        <span aria-hidden="true"><i class="m-dot"></i> CSS3</span>
+        <span aria-hidden="true"><i class="m-dot"></i> SQL</span>
+        <span aria-hidden="true"><i class="m-dot"></i> GIT &amp; GITHUB</span>
+        <span aria-hidden="true"><i class="m-dot"></i> GENERATIVE AI</span>
+        <span aria-hidden="true"><i class="m-dot"></i> GITHUB COPILOT</span>
+        <span aria-hidden="true"><i class="m-dot"></i> DATA ANALYTICS</span>
+        <span aria-hidden="true"><i class="m-dot"></i> PROBLEM SOLVING</span>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section wrap" id="about" data-spy>
+      <div class="section-head" data-reveal="up">
+        <p class="label"><span class="label-idx">01</span> / <span data-scramble="ABOUT">ABOUT</span></p>
+        <div class="heading">
+          <h2>Curious mind.<br><em>Builder's mindset.</em></h2>
+        </div>
+      </div>
+
+      <div class="about">
+        <div class="about-text" data-reveal="left">
+          <h3>I’m an aspiring developer focused on learning by building.</h3>
+          <p>I like exploring how software works, improving my problem-solving skills, and creating practical applications. My current work includes a fitness tracking platform and an AI-focused career platform.</p>
+          <p>This portfolio is where I share what I’m learning and the projects I’m working on. It will grow as I do.</p>
+
+          <blockquote class="spotlight-card">
+            <span class="quote-glyph" aria-hidden="true">✳</span>
+            <p>“Progress comes from staying curious, writing code, and improving one step at a time.”</p>
+            <small>MY DEVELOPMENT PHILOSOPHY</small>
+          </blockquote>
+        </div>
+
+        <!-- Interactive Mini Developer Terminal -->
+        <div class="console-card spotlight-card" id="mini-console" data-reveal="right">
+          <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="console-title">anurag@portfolio:~ — interactive shell</span>
+            <button class="console-clear" id="console-clear" type="button" title="Clear terminal">clear</button>
+          </div>
+          <div class="console-output" id="console-output" aria-live="polite"></div>
+          <div class="console-chips" aria-label="Quick terminal commands">
+            <button type="button" data-cmd="whoami">whoami</button>
+            <button type="button" data-cmd="skills">skills</button>
+            <button type="button" data-cmd="projects">projects</button>
+            <button type="button" data-cmd="certs">certs</button>
+            <button type="button" data-cmd="github">github</button>
+            <button type="button" data-cmd="help">help</button>
+          </div>
+          <form class="console-input-row" id="console-form" autocomplete="off">
+            <span class="prompt-symbol">❯</span>
+            <input id="console-input" type="text" placeholder="Type a command (try: help)" aria-label="Terminal command input">
+          </form>
+        </div>
+      </div>
+
+      <!-- Scroll-Triggered Live Stats -->
+      <div class="stats-strip" data-reveal="up">
+        <div class="stat-box spotlight-card">
+          <strong class="stat-num" data-count="5" data-suffix="+">0</strong>
+          <span>Core Technologies</span>
+        </div>
+        <div class="stat-box spotlight-card">
+          <strong class="stat-num" data-count="2" data-suffix="">0</strong>
+          <span>Featured Projects</span>
+        </div>
+        <div class="stat-box spotlight-card">
+          <strong class="stat-num" data-count="6" data-suffix="">0</strong>
+          <span>Certificates &amp; Badges</span>
+        </div>
+        <div class="stat-box spotlight-card">
+          <strong class="stat-num accent-inf">∞</strong>
+          <span>Curiosity to Build</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills" id="skills" data-spy>
+      <div class="wrap">
+        <div class="section-head" data-reveal="up">
+          <p class="label"><span class="label-idx">02</span> / <span data-scramble="TOOLKIT">TOOLKIT</span></p>
+          <h2>Technologies I <em>work with.</em></h2>
+          <p class="sub">The tools I’m learning and using to bring ideas to life. Click any card to inspect how I use it.</p>
+        </div>
+
+        <div class="skill-grid" id="skill-grid" data-stagger>
+          <article class="skill-card spotlight-card tilt-card active" tabindex="0" role="button" aria-pressed="true" data-skill="python" data-reveal="up">
+            <div class="skill-top">
+              <b class="py">Py</b>
+              <span class="skill-badge">Core</span>
+            </div>
+            <h3>Python</h3>
+            <p>Programming &amp; problem solving</p>
+            <div class="skill-meter"><i style="--level:82%"></i></div>
+          </article>
+
+          <article class="skill-card spotlight-card tilt-card" tabindex="0" role="button" aria-pressed="false" data-skill="javascript" data-reveal="up">
+            <div class="skill-top">
+              <b class="js">JS</b>
+              <span class="skill-badge">Active</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive web experiences</p>
+            <div class="skill-meter"><i style="--level:78%"></i></div>
+          </article>
+
+          <article class="skill-card spotlight-card tilt-card" tabindex="0" role="button" aria-pressed="false" data-skill="html" data-reveal="up">
+            <div class="skill-top">
+              <b class="html">5</b>
+              <span class="skill-badge">Core</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic web structure</p>
+            <div class="skill-meter"><i style="--level:88%"></i></div>
+          </article>
+
+          <article class="skill-card spotlight-card tilt-card" tabindex="0" role="button" aria-pressed="false" data-skill="css" data-reveal="up">
+            <div class="skill-top">
+              <b class="css">#</b>
+              <span class="skill-badge">Active</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Responsive visual design</p>
+            <div class="skill-meter"><i style="--level:84%"></i></div>
+          </article>
+
+          <article class="skill-card spotlight-card tilt-card" tabindex="0" role="button" aria-pressed="false" data-skill="sql" data-reveal="up">
+            <div class="skill-top">
+              <b class="sql">DB</b>
+              <span class="skill-badge">Growing</span>
+            </div>
+            <h3>SQL</h3>
+            <p>Structured data</p>
+            <div class="skill-meter"><i style="--level:70%"></i></div>
+          </article>
+        </div>
+
+        <!-- Interactive Skill Inspector Bar -->
+        <div class="skill-inspector spotlight-card" id="skill-inspector" data-reveal="up" aria-live="polite">
+          <div class="inspector-meta">
+            <span class="inspector-tag" id="inspector-tag">PYTHON</span>
+            <h3 id="inspector-title">Programming &amp; problem solving</h3>
+            <p id="inspector-desc">Writing clean logic, practicing core fundamentals, and turning algorithmic thinking into working scripts and applications.</p>
+          </div>
+          <pre class="inspector-code"><code id="inspector-code">def build(idea):
+    return learn(idea) + iterate(idea)
+
+print(build("useful software"))</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section wrap" id="projects" data-spy>
+      <div class="section-head" data-reveal="up">
+        <p class="label"><span class="label-idx">03</span> / <span data-scramble="SELECTED WORK">SELECTED WORK</span></p>
+        <h2>Projects that turn ideas <em>into reality.</em></h2>
+        <p class="sub">A look at what I’m building. Details will grow as each project develops.</p>
+      </div>
+
+      <div class="projects" data-stagger>
+        <!-- Fit Track -->
+        <article class="project spotlight-card tilt-card" data-reveal="up">
+          <div class="visual fitness">
+            <div class="visual-grid" aria-hidden="true"></div>
+            <div class="mock">
+              <aside>
+                <i class="m-pill"></i>
+                <i class="m-pill"></i>
+                <i class="m-pill"></i>
+              </aside>
+              <div class="mock-main">
+                <div class="mock-top"><i></i><span class="live-dot"></span></div>
+                <div class="stats"><b></b><b></b><b></b></div>
+                <div class="chart">
+                  <span style="--h:55%"></span>
+                  <span style="--h:88%"></span>
+                  <span style="--h:68%"></span>
+                  <span style="--h:94%"></span>
+                  <span style="--h:62%"></span>
+                  <span style="--h:82%"></span>
+                </div>
+              </div>
+            </div>
+            <small>01 / FITNESS</small>
+            <span class="visual-badge">LIVE UI PREVIEW</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <small>WEB APPLICATION</small>
+              <span class="status-pill"><i class="pulse-dot"></i> Active</span>
+            </div>
+            <h3>Fit Track</h3>
+            <p>A fitness tracking platform with dedicated experiences for students, coaches, and administrators.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/duttaanurag88?tab=repositories" target="_blank" rel="noreferrer">Find project repository ↗</a>
+              <button class="project-inspect" type="button" data-project="fit-track">Inspect</button>
+            </div>
+            <small class="note">Replace with the exact Fit Track repository URL when confirmed.</small>
+          </div>
+        </article>
+
+        <!-- CareerConnect AI -->
+        <article class="project spotlight-card tilt-card" data-reveal="up">
+          <div class="visual career">
+            <div class="visual-grid" aria-hidden="true"></div>
+            <div class="window">
+              <div class="bar">
+                <span class="w-dots"><i></i><i></i><i></i></span>
+                <span class="w-title">careerconnect.ai</span>
+              </div>
+              <div class="window-content">
+                <aside></aside>
+                <div class="window-rows">
+                  <i class="ai-header"></i>
+                  <b><span class="match-tag">AI</span></b>
+                  <b><span class="match-tag cyan">MATCH</span></b>
+                  <b><span class="match-tag">TRACK</span></b>
+                  <div class="ai-scanner" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <small>02 / CAREER</small>
+            <span class="visual-badge cyan">AI PLATFORM</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <small>AI-POWERED PLATFORM</small>
+              <span class="status-pill cyan"><i class="pulse-dot"></i> AI Focus</span>
+            </div>
+            <h3>CareerConnect AI</h3>
+            <p>An AI-powered job and internship platform focused on resume analysis, skill matching, and application tracking.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>AI</span>
+              <span>Career Tech</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/duttaanurag88/CareerConnect-AI" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+              <button class="project-inspect" type="button" data-project="careerconnect">Inspect</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="footnote" data-reveal="up">Explore the repositories for current code, updates, and project progress.</p>
+    </section>
+
+    <!-- ===== CERTIFICATES ===== -->
+    <section class="section certificates-section" id="certificates" data-spy>
+      <div class="wrap">
+        <div class="certs-header" data-reveal="up">
+          <div>
+            <p class="label"><span class="label-idx">04</span> / <span data-scramble="CERTIFICATIONS & ACHIEVEMENTS">CERTIFICATIONS &amp; ACHIEVEMENTS</span></p>
+            <h2>Learning milestones.<br><em>Proof of progress.</em></h2>
+            <p class="sub">A collection of certificates, completion badges, and learning achievements earned through structured programmes and self-paced learning.</p>
+          </div>
+
+          <div class="cert-filters" role="tablist" aria-label="Filter certificates">
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all" type="button">All <span>6</span></button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="ai" type="button">AI &amp; Cloud <span>3</span></button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="microsoft" type="button">Microsoft Learn <span>2</span></button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="git" type="button">Git <span>1</span></button>
+          </div>
+        </div>
+
+        <div class="certificate-grid" id="certificate-grid" data-stagger>
+          <article class="certificate-card spotlight-card" data-category="ai" data-reveal="up"
+            data-title="AI For All — AI Aware"
+            data-provider="INTEL · CBSE · DIGITAL INDIA"
+            data-meta="14 September 2025"
+            data-preview="certificates/ai-for-all-ai-aware-certificate.webp"
+            data-file="certificates/ai-for-all-ai-aware-certificate.webp"
+            data-file-label="Open certificate ↗"
+            data-extra="certificates/ai-for-all-ai-aware-badge.webp"
+            data-extra-label="View badge">
+            <button class="certificate-image" type="button" aria-label="Preview AI For All — AI Aware certificate">
+              <img src="certificates/ai-for-all-ai-aware-certificate.webp" alt="AI For All — AI Aware certificate" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">INTEL · CBSE · DIGITAL INDIA</span>
+              <h3>AI For All — AI Aware</h3>
+              <p>Completed the AI Aware stage of the AI For All programme.</p>
+              <div class="certificate-meta">14 September 2025</div>
+              <div class="certificate-links">
+                <a href="certificates/ai-for-all-ai-aware-certificate.webp" target="_blank" rel="noreferrer">View certificate ↗</a>
+                <a href="certificates/ai-for-all-ai-aware-badge.webp" target="_blank" rel="noreferrer">View badge</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card spotlight-card" data-category="ai" data-reveal="up"
+            data-title="AI For All — AI Appreciate"
+            data-provider="INTEL · CBSE · DIGITAL INDIA"
+            data-meta="14 September 2025"
+            data-preview="certificates/ai-for-all-ai-appreciate-certificate.webp"
+            data-file="certificates/ai-for-all-ai-appreciate-certificate.webp"
+            data-file-label="Open certificate ↗"
+            data-extra="certificates/ai-for-all-ai-appreciate-badge.webp"
+            data-extra-label="View badge">
+            <button class="certificate-image" type="button" aria-label="Preview AI For All — AI Appreciate certificate">
+              <img src="certificates/ai-for-all-ai-appreciate-certificate.webp" alt="AI For All — AI Appreciate certificate" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">INTEL · CBSE · DIGITAL INDIA</span>
+              <h3>AI For All — AI Appreciate</h3>
+              <p>Completed the AI Appreciate stage of the AI For All programme.</p>
+              <div class="certificate-meta">14 September 2025</div>
+              <div class="certificate-links">
+                <a href="certificates/ai-for-all-ai-appreciate-certificate.webp" target="_blank" rel="noreferrer">View certificate ↗</a>
+                <a href="certificates/ai-for-all-ai-appreciate-badge.webp" target="_blank" rel="noreferrer">View badge</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card spotlight-card" data-category="ai" data-reveal="up"
+            data-title="Introduction to Generative AI"
+            data-provider="GOOGLE CLOUD"
+            data-meta="Completion badge"
+            data-preview="certificates/google-cloud-introduction-to-generative-ai.webp"
+            data-file="certificates/google-cloud-introduction-to-generative-ai.webp"
+            data-file-label="Open badge ↗">
+            <button class="certificate-image badge-preview" type="button" aria-label="Preview Google Cloud Introduction to Generative AI completion badge">
+              <img src="certificates/google-cloud-introduction-to-generative-ai.webp" alt="Google Cloud Introduction to Generative AI completion badge" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">GOOGLE CLOUD</span>
+              <h3>Introduction to Generative AI</h3>
+              <p>Completion badge for introductory learning in generative AI.</p>
+              <div class="certificate-meta">Completion badge</div>
+              <div class="certificate-links">
+                <a href="certificates/google-cloud-introduction-to-generative-ai.webp" target="_blank" rel="noreferrer">View badge ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card spotlight-card" data-category="microsoft" data-reveal="up"
+            data-title="Introduction to Prompt Engineering with GitHub Copilot"
+            data-provider="MICROSOFT LEARN"
+            data-meta="4 December 2026"
+            data-preview="certificates/microsoft-github-copilot-prompt-engineering.webp"
+            data-file="certificates/microsoft-github-copilot-prompt-engineering.webp"
+            data-file-label="Open achievement ↗"
+            data-extra="https://learn.microsoft.com/en-in/users/anuragdutta-2510/achievements/print/j8lnagvt"
+            data-extra-label="Microsoft Learn">
+            <button class="certificate-image" type="button" aria-label="Preview Microsoft Learn achievement for Introduction to prompt engineering with GitHub Copilot">
+              <img src="certificates/microsoft-github-copilot-prompt-engineering.webp" alt="Microsoft Learn achievement for Introduction to prompt engineering with GitHub Copilot" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">MICROSOFT LEARN</span>
+              <h3>Introduction to Prompt Engineering with GitHub Copilot</h3>
+              <p>Completed a Microsoft Learn achievement covering prompt engineering with GitHub Copilot.</p>
+              <div class="certificate-meta">4 December 2026</div>
+              <div class="certificate-links">
+                <a href="certificates/microsoft-github-copilot-prompt-engineering.webp" target="_blank" rel="noreferrer">View achievement ↗</a>
+                <a href="https://learn.microsoft.com/en-in/users/anuragdutta-2510/achievements/print/j8lnagvt" target="_blank" rel="noreferrer">Microsoft Learn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card spotlight-card" data-category="microsoft" data-reveal="up"
+            data-title="Explore the Analytics Process That Turns Data into Insights"
+            data-provider="MICROSOFT LEARN"
+            data-meta="5 December 2026"
+            data-preview="certificates/microsoft-analytics-process-achievement-preview.jpg"
+            data-file="certificates/microsoft-analytics-process-achievement.pdf"
+            data-file-label="Open achievement PDF ↗"
+            data-extra="https://learn.microsoft.com/en-us/users/anuragdutta-2510/achievements/print/pcdhkd94?source=docs"
+            data-extra-label="Microsoft Learn">
+            <button class="certificate-image" type="button" aria-label="Preview Microsoft Learn achievement for exploring the analytics process">
+              <img src="certificates/microsoft-analytics-process-achievement-preview.jpg" alt="Microsoft Learn achievement for exploring the analytics process" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">MICROSOFT LEARN</span>
+              <h3>Explore the Analytics Process That Turns Data into Insights</h3>
+              <p>Completed a learning achievement exploring how data analytics turns data into insights.</p>
+              <div class="certificate-meta">5 December 2026</div>
+              <div class="certificate-links">
+                <a href="certificates/microsoft-analytics-process-achievement.pdf" target="_blank" rel="noreferrer">View achievement PDF ↗</a>
+                <a href="https://learn.microsoft.com/en-us/users/anuragdutta-2510/achievements/print/pcdhkd94?source=docs" target="_blank" rel="noreferrer">Microsoft Learn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card spotlight-card" data-category="git" data-reveal="up"
+            data-title="Foundations of Git"
+            data-provider="CERTIFICATION COURSE"
+            data-meta="Issued 12 December 2026"
+            data-preview="certificates/foundations-of-git-certificate-preview.jpg"
+            data-file="certificates/foundations-of-git-certificate.pdf"
+            data-file-label="Open certificate PDF ↗">
+            <button class="certificate-image" type="button" aria-label="Preview Foundations of Git certification course certificate">
+              <img src="certificates/foundations-of-git-certificate-preview.jpg" alt="Foundations of Git certification course certificate" loading="lazy">
+              <span class="zoom-hint">⤢ Preview</span>
+            </button>
+            <div class="certificate-body">
+              <span class="certificate-provider">CERTIFICATION COURSE</span>
+              <h3>Foundations of Git</h3>
+              <p>Completed the Foundations of Git certification course.</p>
+              <div class="certificate-meta">Issued 12 December 2026</div>
+              <div class="certificate-links">
+                <a href="certificates/foundations-of-git-certificate.pdf" target="_blank" rel="noreferrer">View certificate PDF ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="certificate-note" data-reveal="up">Certificates and badges are displayed as provided. Click any preview to zoom in, or select a link to open the original file.</p>
+      </div>
+    </section>
+
+    <!-- ===== JOURNEY ===== -->
+    <section class="journey" id="journey" data-spy>
+      <div class="journey-bg-code" aria-hidden="true">while(learning){ build(); ship(); reflect(); improve(); }</div>
+      <div class="wrap journey-inner" data-reveal="up">
+        <div>
+          <p class="label"><span class="label-idx">05</span> / <span data-scramble="WHAT'S NEXT">WHAT'S NEXT</span></p>
+          <h2>Always building.<br><em>Always becoming.</em></h2>
+        </div>
+        <div class="journey-copy">
+          <p>I’m strengthening my fundamentals, exploring new tools, and improving my projects through hands-on practice. This portfolio will evolve alongside that journey.</p>
+          <a class="journey-cta" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">
+            Follow my work on GitHub <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section wrap" id="contact" data-spy>
+      <div class="contact spotlight-card" data-reveal="scale">
+        <div class="contact-left">
+          <p class="label"><span class="label-idx">06</span> / <span data-scramble="CONTACT">CONTACT</span></p>
+          <h2>Have an idea?<br><em>Let's connect.</em></h2>
+          <p class="sub">Find my work and follow my development journey on GitHub.</p>
+          <div class="contact-actions">
+            <a class="btn primary magnetic" href="https://github.com/duttaanurag88" target="_blank" rel="noreferrer">Visit my GitHub <span>↗</span></a>
+            <button class="btn secondary magnetic" id="copy-github-btn" type="button">
+              <span id="copy-github-label">Copy GitHub URL</span>
+            </button>
+          </div>
+        </div>
+        <div class="signature" id="signature-parallax">
+          A<span>.</span>
+          <small>ANURAG DUTTA<br>github.com/duttaanurag88 ↗</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="logo" href="#home">
+      <b class="logo-mark">A</b>
+      <span>ANURAG</span><span class="logo-dot">.</span>
+    </a>
+    <p class="footer-mid">
+      Designed &amp; built with curiosity and code. © <span id="year"></span> Anurag Dutta.
+      <span class="footer-sep">·</span>
+      <span class="footer-clock" id="footer-clock">IST --:--</span>
+    </p>
+    <a class="back-top" id="back-top" href="#home" aria-label="Back to top">
+      <svg class="top-ring" viewBox="0 0 36 36" aria-hidden="true">
+        <circle class="ring-bg" cx="18" cy="18" r="16"></circle>
+        <circle class="ring-fg" id="top-ring-fg" cx="18" cy="18" r="16"></circle>
+      </svg>
+      <span>↑</span>
+    </a>
+  </footer>
+
+  <!-- ===== CERTIFICATE LIGHTBOX MODAL ===== -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog cert-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close certificate preview">✕</button>
+      <div class="cert-modal-stage">
+        <button class="cert-nav prev" id="cert-prev" type="button" aria-label="Previous certificate">‹</button>
+        <img id="cert-modal-img" src="" alt="">
+        <button class="cert-nav next" id="cert-next" type="button" aria-label="Next certificate">›</button>
+      </div>
+      <div class="cert-modal-info">
+        <div>
+          <span class="certificate-provider" id="cert-modal-provider"></span>
+          <h3 id="cert-modal-title"></h3>
+          <span class="certificate-meta" id="cert-modal-meta"></span>
+        </div>
+        <div class="cert-modal-links" id="cert-modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROJECT INSPECTOR MODAL ===== -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog project-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close project details">✕</button>
+      <span class="certificate-provider" id="project-modal-kicker"></span>
+      <h3 id="project-modal-title"></h3>
+      <p id="project-modal-desc"></p>
+      <div class="modal-highlights" id="project-modal-highlights"></div>
+      <div class="tags" id="project-modal-tags"></div>
+      <div class="project-modal-foot">
+        <a class="btn primary" id="project-modal-link" href="#" target="_blank" rel="noreferrer">Open on GitHub ↗</a>
+        <small class="note" id="project-modal-note" hidden></small>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COMMAND PALETTE (CTRL+K) ===== -->
+  <div class="modal palette-modal" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog palette-dialog">
+      <div class="palette-input-wrap">
+        <span class="prompt-symbol">⌘</span>
+        <input id="palette-input" type="text" placeholder="Jump to section, project, or action..." autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox"></ul>
+      <div class="palette-hint">
+        <span><kbd>↑↓</kbd> Navigate</span>
+        <span><kbd>↵</kbd> Select</span>
+        <span><kbd>Esc</kbd> Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
