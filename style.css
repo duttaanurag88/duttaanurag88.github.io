@@ -48,3 +48,24 @@ body:after{content:"";position:fixed;width:480px;height:480px;right:-180px;top:8
 @media(max-width:850px){.art{height:420px}.profile-frame{width:270px;height:330px}.orbit-one{width:340px;height:340px}.orbit-two{width:390px;height:390px}}
 @media(max-width:600px){.hero{padding-top:58px}.art{height:390px;margin-top:10px}.profile-frame{width:245px;height:300px}.orbit-one{width:300px;height:300px}.orbit-two{width:340px;height:340px}.f1{right:-2px;top:54px}.f2{left:-4px;bottom:55px}.f3{right:0;bottom:4px}.terminal-chip{font-size:9px;max-width:100%;overflow:hidden}.terminal-chip code{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){body:after,.orbit-one,.orbit-two,.profile-frame,.float,.f3,.type-caret{animation:none!important}}
+
+
+/* ===== Certificates and learning achievements ===== */
+.certificates-section{background:linear-gradient(180deg,transparent,#111b30a8,transparent)}
+.certificate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.certificate-card{min-width:0;overflow:hidden;border:1px solid #ffffff1c;border-radius:14px;background:#121b2e;transition:transform .25s,border-color .25s,box-shadow .25s}
+.certificate-card:hover{transform:translateY(-5px);border-color:#62d9d16b;box-shadow:0 20px 55px #0003}
+.certificate-image{height:205px;display:flex;align-items:center;justify-content:center;padding:12px;background:#f4f6fa;overflow:hidden}
+.certificate-image img{display:block;width:100%;height:100%;object-fit:contain}
+.certificate-image.badge-preview img{width:72%;height:100%;object-fit:contain}
+.certificate-body{padding:20px}
+.certificate-provider{font-size:9px;letter-spacing:1.4px;color:#62d9d1;font-weight:700}
+.certificate-body h3{font:600 18px/1.35 'Space Grotesk';margin:10px 0}
+.certificate-body p{min-height:60px;color:#9aa8c2;font-size:12px;line-height:1.8;margin:0 0 12px}
+.certificate-meta{color:#71809a;font-size:10px;letter-spacing:.4px;padding-bottom:14px}
+.certificate-links{display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid #ffffff18;padding-top:13px}
+.certificate-links a{font-size:11px;color:#b6aaff;font-weight:700}
+.certificate-links a:hover{color:#62d9d1}
+.certificate-note{font-size:10px;color:#71809a;margin-top:18px}
+@media(max-width:900px){.certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.certificate-grid{grid-template-columns:1fr}.certificate-image{height:220px}.certificate-body p{min-height:0}}
