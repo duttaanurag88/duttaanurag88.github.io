@@ -35,6 +35,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
   background: var(--bg);
+  overflow-x: clip;
 }
 
 body {
@@ -44,7 +45,12 @@ body {
   color: var(--text);
   font: 15px/1.7 var(--font-sans);
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+}
+
+main {
+  overflow-x: clip;
 }
 
 ::selection {
@@ -509,11 +515,13 @@ body[data-fx="off"] .marquee-track {
   padding-bottom: 92px;
 }
 
-.hero-copy { position: relative; z-index: 2; }
+.hero-copy { position: relative; z-index: 2; min-width: 0; }
 
 .eyebrow {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
+  max-width: 100%;
   gap: 10px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(16, 25, 45, 0.62);
@@ -753,6 +761,8 @@ body[data-fx="off"] .fx-dot {
 /* ===== Hero Portrait Stage ===== */
 .art {
   height: 500px;
+  min-width: 0;
+  max-width: 100%;
   display: grid;
   place-items: center;
   position: relative;
@@ -1060,6 +1070,7 @@ body[data-fx="off"] .fx-dot {
 /* ===== Sections ===== */
 .section {
   padding-block: 112px;
+  overflow-x: clip;
 }
 
 .section h2, .journey h2, .contact h2 {
@@ -1090,6 +1101,14 @@ body[data-fx="off"] .fx-dot {
   gap: 44px;
   align-items: start;
   margin-top: 38px;
+}
+
+.about > *,
+.skill-inspector > *,
+.projects > *,
+.journey-inner > *,
+.contact > * {
+  min-width: 0;
 }
 
 .about-text h3 {
@@ -1828,6 +1847,7 @@ body[data-fx="off"] .fx-dot {
   position: relative;
   display: inline-flex;
   flex-wrap: wrap;
+  max-width: 100%;
   gap: 4px;
   padding: 5px;
   border-radius: 12px;
@@ -2438,7 +2458,7 @@ body[data-fx="off"] .fx-dot {
     padding-top: 48px;
     padding-bottom: 84px;
   }
-  .art { height: 430px; }
+  .art { height: 430px; overflow: hidden; }
   .about { grid-template-columns: 1fr; gap: 30px; }
   .skill-grid { grid-template-columns: repeat(3, 1fr); }
   .skill-inspector { grid-template-columns: 1fr; gap: 18px; }
@@ -2449,9 +2469,14 @@ body[data-fx="off"] .fx-dot {
   .signature { font-size: 92px; }
 }
 
+@media (pointer: coarse) {
+  .cursor-glow { display: none !important; }
+}
+
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 34px); }
   .nav-mobile-actions { display: flex; }
+  .cursor-glow { display: none !important; }
   .links {
     display: none;
     position: absolute;
@@ -2469,23 +2494,30 @@ body[data-fx="off"] .fx-dot {
   .cmd-trigger { display: none; }
   .github { justify-content: center; }
 
-  .hero-title { letter-spacing: -2.8px; }
-  .art { height: 390px; }
-  .profile-frame { width: 245px; height: 302px; }
-  .orbit-one { width: 300px; height: 300px; }
-  .orbit-two { width: 348px; height: 348px; }
-  .orbit-three { width: 262px; height: 262px; }
-  .f1 { top: 48px; right: 0; }
-  .f2 { bottom: 86px; left: 0; }
-  .f3 { bottom: 38px; right: 0; }
+  .hero-title { font-size: clamp(46px, 13.5vw, 64px); letter-spacing: -2.4px; }
+  .art { height: 375px; overflow: hidden; }
+  .profile-frame { width: min(240px, 68vw); height: min(296px, 84vw); }
+  .orbit-one { width: min(286px, 82vw); height: min(286px, 82vw); }
+  .orbit-two { width: min(322px, 92vw); height: min(322px, 92vw); }
+  .orbit-three { width: min(250px, 72vw); height: min(250px, 72vw); }
+  .hc-tl { left: 4px; }
+  .hc-tr { right: 4px; }
+  .hc-bl { left: 4px; }
+  .hc-br { right: 4px; }
+  .f1 { top: 48px; right: 2px; }
+  .f2 { bottom: 86px; left: 2px; }
+  .f3 { bottom: 38px; right: 2px; }
   .f4 { display: none; }
+
+  [data-reveal="left"],
+  [data-reveal="right"] { transform: translateY(22px); }
 
   .section { padding-block: 78px; }
   .projects { grid-template-columns: 1fr; }
   .skill-grid { grid-template-columns: repeat(2, 1fr); }
   .certificate-grid { grid-template-columns: 1fr; }
   .contact { flex-direction: column; align-items: flex-start; padding: 30px 24px; }
-  .signature { text-align: left; font-size: 74px; letter-spacing: -7px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14); width: 100%; }
+  .signature { text-align: left; font-size: 74px; letter-spacing: -7px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14); width: 100%; overflow-wrap: anywhere; }
   .footer { flex-wrap: wrap; }
   .footer-mid { order: 3; width: 100%; }
   .cert-modal-stage { padding: 20px 14px; }
